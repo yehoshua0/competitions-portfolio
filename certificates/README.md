@@ -15,7 +15,7 @@ All competition certificates earned across **Zindi** and **Kaggle**.
         <img src="./3LC%20Multi-Vehicle%20Detection%20ChallengeCertificate_Second%20Place.png" width="280" alt="3LC Multi-Vehicle Detection certificate">
       </a>
       <br><br>
-      <b>🥈 2nd Place — 3LC Multi-Vehicle Detection</b>
+      <b>🥈 2nd Place: 3LC Multi-Vehicle Detection</b>
       <br>
       <sub>🚗 Kaggle · 3LC.AI · June 2026</sub>
     </td>
@@ -24,7 +24,7 @@ All competition certificates earned across **Zindi** and **Kaggle**.
         <img src="./Jack517-Togo%20Fiber%20Optics%20Uptake%20Prediction%20Challenge.png" width="280" alt="Togo Fiber Optics certificate">
       </a>
       <br><br>
-      <b>🥉 3rd Place — Togo Fiber Optics Uptake Prediction</b>
+      <b>🥉 3rd Place: Togo Fiber Optics Uptake Prediction</b>
       <br>
       <sub>🇹🇬 Zindi · Ministry of Digital Economy (Togo) · June 2024</sub>
     </td>
@@ -51,7 +51,7 @@ All competition certificates earned across **Zindi** and **Kaggle**.
         <img src="./yehoshua-Amini%20GeoFM%20Decoding%20the%20Field%20Challenge.png" width="280" alt="Amini GeoFM certificate">
       </a>
       <br><br>
-      <b>Amini GeoFM — Decoding the Field</b>
+      <b>Amini GeoFM: Decoding the Field</b>
       <br>
       <sub>🛰️ Zindi · Amini</sub>
     </td>
@@ -127,7 +127,7 @@ All competition certificates earned across **Zindi** and **Kaggle**.
         <img src="./yehoshua-MPEG-G-%20Decoding%20the%20Dialogue.png" width="280" alt="MPEG-G Decoding the Dialogue certificate">
       </a>
       <br><br>
-      <b>MPEG-G — Decoding the Dialogue</b>
+      <b>MPEG-G: Decoding the Dialogue</b>
       <br>
       <sub>💬 Zindi · MPEG-G</sub>
     </td>

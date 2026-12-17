@@ -53,7 +53,7 @@ Other podiums without a public repository:
         <img src="./certificates/3LC Multi-Vehicle Detection ChallengeCertificate_Second Place.png" width="360" alt="3LC Multi-Vehicle Detection certificate">
       </a>
       <br><br>
-      <b>🥈 2nd Place — 3LC Multi-Vehicle Detection</b>
+      <b>🥈 2nd Place: 3LC Multi-Vehicle Detection</b>
       <br>
       <sub>🚗 Kaggle · 3LC.AI · June 2026</sub>
     </td>
@@ -62,7 +62,7 @@ Other podiums without a public repository:
         <img src="./certificates/Jack517-Togo Fiber Optics Uptake Prediction Challenge.png" width="360" alt="Togo Fiber Optics certificate">
       </a>
       <br><br>
-      <b>🥉 3rd Place — Togo Fiber Optics Uptake Prediction</b>
+      <b>🥉 3rd Place: Togo Fiber Optics Uptake Prediction</b>
       <br>
       <sub>🇹🇬 Zindi · Ministry of Digital Economy (Togo) · June 2024</sub>
     </td>
@@ -109,11 +109,11 @@ Already cloned without submodules: `git submodule update --init --recursive`. De
 
 ## 📢 They talked about it
 
-- [Meet the winners of the Lost in Transcription Challenge](https://drivendata.co/blog/lost-in-transcription-winners) — DrivenData blog, honorable mention for the Spanish–Nahuatl track · December 9, 2026
-- [We Have Our Winners! The 3LC.AI Multi-Vehicle Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7476312948538478592-z6lw) — LinkedIn post, 2nd place: "a repeat top performer across our challenges" · 2026
-- [Winners Announcement — The 3LC Cotton Weed Detection Challenge](https://www.kaggle.com/competitions/the-3lc-cotton-weed-detection-challenge/discussion/656852) — Kaggle, 3rd place and Most Innovative Solution award · 2025
-- [We Have Our Winners! The 3LC.AI Cotton Weed Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7404907853053894656-rG2h) — LinkedIn post · December 10, 2025
-- [Awards ceremony: "AI Challenge — Predicting the adoption of fiber optics in Togo"](https://digital.gouv.tg/evenements/ceremonie-de-remise-de-prix-challenge-ia?lang=en) — Ministry of Digital Economy and Digital Transformation (MENTD), with the Togo Digital Agency (ATD) and Zindi · October 18, 2024
+- [Meet the winners of the Lost in Transcription Challenge](https://drivendata.co/blog/lost-in-transcription-winners), DrivenData blog, honorable mention for the Spanish–Nahuatl track · December 9, 2026
+- [We Have Our Winners! The 3LC.AI Multi-Vehicle Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7476312948538478592-z6lw), LinkedIn post, 2nd place: "a repeat top performer across our challenges" · 2026
+- [Winners Announcement: The 3LC Cotton Weed Detection Challenge](https://www.kaggle.com/competitions/the-3lc-cotton-weed-detection-challenge/discussion/656852), Kaggle, 3rd place and Most Innovative Solution award · 2025
+- [We Have Our Winners! The 3LC.AI Cotton Weed Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7404907853053894656-rG2h), LinkedIn post · December 10, 2025
+- [Awards ceremony: "AI Challenge: Predicting the adoption of fiber optics in Togo"](https://digital.gouv.tg/evenements/ceremonie-de-remise-de-prix-challenge-ia?lang=en), Ministry of Digital Economy and Digital Transformation (MENTD), with the Togo Digital Agency (ATD) and Zindi · October 18, 2024
 
 ## 📫 Connect
 
