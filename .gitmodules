@@ -7,3 +7,6 @@
 [submodule "kaggle/3lc-mvdc"]
 	path = kaggle/3lc-mvdc
 	url = https://github.com/yehoshua0/3lc-mvdc.git
+[submodule "zindi/waxal-asr-phase2"]
+	path = zindi/waxal-asr-phase2
+	url = https://github.com/yehoshua0/waxal-asr-phase2.git

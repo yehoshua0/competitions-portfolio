@@ -2,38 +2,49 @@
 
 ![Header Image](./img/header.jpg)
 
-Welcome to my global competition portfolio! This repository serves as a centralized hub for all my competitive data science and AI endeavors, spanning **Natural Language Processing (NLP)**, **Computer Vision (CV)**, and **Machine Learning (ML)**.
-It is my new year competition portfolio.
-Previous portfolio can be found [here](https://github.com/yehoshua0/y_datascience_projects) and [there](https://github.com/yehoshua0/yhsml).
+Competition work by **Kodjo Josué AYITEY (Yehoshua)**, Data Scientist at Togo AI Lab: speech recognition for African languages, computer vision, Earth observation and tabular ML. Each entry is a self-contained repository with its write-up and reproduction steps.
+
+Earlier work lives in [y_datascience_projects](https://github.com/yehoshua0/y_datascience_projects) and [yhsml](https://github.com/yehoshua0/yhsml).
 
 <p align="center">
-  <a href="https://zindi.africa/users/yehoshua">
-    <img src="./img/gold_medal.svg" width="120" alt="Zindi Gold Medals">
+  <a href="https://zindi.world/users/yehoshua">
+    <img src="./img/gold_medal.svg" width="110" alt="Zindi gold medals">
   </a>
-  <a href="https://zindi.africa/users/yehoshua">
-    <img src="./img/silver_medal.svg" width="120" alt="Zindi Silver Medals">
+  <a href="https://zindi.world/users/yehoshua">
+    <img src="./img/silver_medal.svg" width="110" alt="Zindi silver medals">
   </a>
-  <a href="https://zindi.africa/users/yehoshua">
-    <img src="./img/bronze_medal.svg" width="120" alt="Zindi Bronze Medals">
+  <a href="https://zindi.world/users/yehoshua">
+    <img src="./img/bronze_medal.svg" width="110" alt="Zindi bronze medals">
   </a>
   <br>
-  <b>🏆 Zindi Performance 🏆</b><br>
-  <i>Top Competitive Data Scientist at Zindi Africa</i>
+  <b>Zindi: 4 gold · 7 silver · 8 bronze</b>
 </p>
 
-## 📜 Top Achievement Certificates
+## At a glance
+
+| | |
+| :--- | :--- |
+| **Zindi** | **#1 in Togo** (all-time) · #46 worldwide, best #38 · 47 challenges · 1.2K submissions |
+| **Kaggle** | 46 competitions (41 solo) |
+| **Hugging Face** | [12 ASR models](https://huggingface.co/yehoshua01) (MMS-1B, Whisper, HuBERT) for Lingala and Shona |
+
+_Figures as of December 2026._
+
+## 🏆 Featured Competitions
+
+| Competition | Domain | Platform | Core tech | Result |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google WAXAL ASR, phase 2](./zindi/waxal-asr-phase2)** | Speech | Zindi | MMS-1B adapters, Whisper, LID routing, pseudo-labels, KenLM | **4th** · private 0.7718 (WER 0.365, CER 0.110) |
+| **[3LC Multi-Vehicle Detection](./kaggle/3lc-mvdc)** | CV | Kaggle | Data-centric AI, YOLOv8n, sequence-aware split, HDBSCAN weighting | 🥈 **2nd place** (final judging) · private mAP@0.5 0.920 · [demo](https://mvdc-heoshua.streamlit.app) |
+| **[3LC Cotton Weed Detection](./kaggle/the-3lc-cotton-weed-detection-challenge)** | CV | Kaggle | Data-centric AI, YOLOv8n, 3LC label iteration | 🥉 **3rd place** (final judging) |
+| **[Togo Fiber Optics Uptake](./zindi/togo-fiber-optics-uptake-prediction-challenge)** | Tabular | Zindi | MOSAIKS satellite features, stacking (XGBoost, LightGBM, CatBoost) | 🥉 **3rd / 93** · private ROC-AUC 0.927 |
+
+Other podiums without a public repository: **2nd / 467** in Lost in Transcription (Spanish–Nahuatl track) and **2nd / 73** in the MPEG-G Microbiome Classification Challenge.
+
+## 📜 Certificates
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
-      <a href="./certificates/Jack517-Togo%20Fiber%20Optics%20Uptake%20Prediction%20Challenge.png">
-        <img src="./certificates/Jack517-Togo Fiber Optics Uptake Prediction Challenge.png" width="360" alt="Togo Fiber Optics certificate">
-      </a>
-      <br><br>
-      <b>🥉 3rd Place — Togo Fiber Optics Uptake Prediction</b>
-      <br>
-      <sub>🇹🇬 Zindi · Ministry of Digital Economy (Togo) · June 2024</sub>
-    </td>
     <td align="center" width="50%">
       <a href="./certificates/3LC%20Multi-Vehicle%20Detection%20ChallengeCertificate_Second%20Place.png">
         <img src="./certificates/3LC Multi-Vehicle Detection ChallengeCertificate_Second Place.png" width="360" alt="3LC Multi-Vehicle Detection certificate">
@@ -43,6 +54,15 @@ Previous portfolio can be found [here](https://github.com/yehoshua0/y_datascienc
       <br>
       <sub>🚗 Kaggle · 3LC.AI · June 2026</sub>
     </td>
+    <td align="center" width="50%">
+      <a href="./certificates/Jack517-Togo%20Fiber%20Optics%20Uptake%20Prediction%20Challenge.png">
+        <img src="./certificates/Jack517-Togo Fiber Optics Uptake Prediction Challenge.png" width="360" alt="Togo Fiber Optics certificate">
+      </a>
+      <br><br>
+      <b>🥉 3rd Place — Togo Fiber Optics Uptake Prediction</b>
+      <br>
+      <sub>🇹🇬 Zindi · Ministry of Digital Economy (Togo) · June 2024</sub>
+    </td>
   </tr>
 </table>
 
@@ -50,59 +70,53 @@ Previous portfolio can be found [here](https://github.com/yehoshua0/y_datascienc
   <a href="./certificates/"><b>🗂️ Browse all 12 certificates →</b></a>
 </p>
 
-## 🏆 Featured Competitions
+## 🛠️ Repository structure
 
-| Competition                                                                                       | Domain | Platform | Core Tech                       | Highlights                                                       |
-| :------------------------------------------------------------------------------------------------ | :----- | :------- | :------------------------------ | :--------------------------------------------------------------- |
-| **[Togo Fiber Optics Uptake](./zindi/togo-fiber-optics-uptake-prediction-challenge)**             | ML     | Zindi    | Tabular, Gradient Boosting      | Predicting fiber optic adoption in Togo. Award-winning entry.    |
-| **[3LC Multi-Vehicle Detection](./kaggle/3lc-mvdc)**                                              | CV     | Kaggle   | Data-centric AI, YOLOv8n, 3LC   | 🥈 2nd Place (mAP@0.5 0.92016). [Live Streamlit demo](https://mvdc-heoshua.streamlit.app). |
-
----
-
-## 🛠️ Repository Structure
-
-Each competition is self-contained within its own directory following a standardized structure:
+This root repository holds no code. Each competition is its own Git repository, pulled in as a submodule under `zindi/` or `kaggle/`:
 
 ```text
-Competition Name/
-├── data/           # Datasets (sampled or links)
-├── notebooks/      # Exploratory Data Analysis & Modeling
-├── src/            # Productionized source code & utilities
-├── scripts/        # Automation and data processing scripts
-├── submissions/    # Final predictions and submission logs
-└── README.md       # Detailed competition report and reproduction steps
+zindi/
+├── togo-fiber-optics-uptake-prediction-challenge
+└── waxal-asr-phase2
+kaggle/
+├── 3lc-mvdc
+└── the-3lc-cotton-weed-detection-challenge
 ```
 
----
+Inside each one, the layout is the same where it applies:
 
-## ⚙️ Deployment & Setup
+```text
+<competition>/
+├── data/           # Datasets (sampled or links)
+├── notebooks/      # Exploration and modelling
+├── src/            # Reusable source code
+├── scripts/        # Automation and data processing
+├── submissions/    # Final predictions and submission logs
+└── README.md       # Write-up and reproduction steps
+```
 
-Most projects use a standardized Python environment.
+## ⚙️ Setup
 
-1.  **Clone the Repo:**
-    ```bash
-    git clone https://github.com/yehoshua0/competitions.git
-    cd competitions
-    ```
-2.  **Environment Setup:**
-    Check the `README.md` or `requirements.txt` within specific competition folders for dependency installation.
+```bash
+git clone --recurse-submodules https://github.com/yehoshua0/competitions-portfolio.git
+cd competitions-portfolio
+```
 
----
+Already cloned without submodules: `git submodule update --init --recursive`. Dependencies are listed in each competition's own `README.md` or `requirements.txt`.
 
-## 📢 They Talked About Me
+## 📢 They talked about it
 
-- [🏆 We Have Our Winners! The 3LC.AI Cotton Weed Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7404907853053894656-rG2h?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEJj1SUB_L3iOMcPsW2TH2IBriNt5c5htPc) — **LinkedIn post** | December 10, 2025
-- [Press release – Awards ceremony “AI Challenge: Predicting the adoption of fiber optics in Togo”](https://digital.gouv.tg/evenements/ceremonie-de-remise-de-prix-challenge-ia?lang=en) — **The Ministry of Digital Economy and Digital Transformation (MENTD), through the Togo Digital Agency (ATD) in collaboration with the Zindi Community** | October 18, 2024
+- [We Have Our Winners! The 3LC.AI Cotton Weed Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7404907853053894656-rG2h) — LinkedIn post · December 10, 2025
+- [Awards ceremony: "AI Challenge — Predicting the adoption of fiber optics in Togo"](https://digital.gouv.tg/evenements/ceremonie-de-remise-de-prix-challenge-ia?lang=en) — Ministry of Digital Economy and Digital Transformation (MENTD), with the Togo Digital Agency (ATD) and Zindi · October 18, 2024
 
----
+## 📫 Connect
 
-## 📫 Connect with Me
-
-- **LinkedIn:** [yehoshua1](https://www.linkedin.com/in/yehoshua1/)
+- **Zindi:** [yehoshua](https://zindi.world/users/yehoshua)
 - **Kaggle:** [aaaml007](https://www.kaggle.com/aaaml007)
-- **Zindi:** [yehoshua](https://www.zindi.africa/yehoshua)
-- **Portfolio Website:** [yehoshua.heoshua.com](http://yehoshua.heoshua.com/)
+- **Hugging Face:** [yehoshua01](https://huggingface.co/yehoshua01)
+- **LinkedIn:** [yehoshua1](https://www.linkedin.com/in/yehoshua1/)
+- **Website:** [yehoshua.heoshua.com](https://yehoshua.heoshua.com/)
 
 ---
 
-_Last Updated: 2026-07-23_
+_Last updated: 2026-12-17_
