@@ -111,7 +111,6 @@ Already cloned without submodules: `git submodule update --init --recursive`. De
 
 - [Meet the winners of the Lost in Transcription Challenge](https://drivendata.co/blog/lost-in-transcription-winners), DrivenData blog, honorable mention for the Spanish–Nahuatl track · December 9, 2026
 - [We Have Our Winners! The 3LC.AI Multi-Vehicle Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7476312948538478592-z6lw), LinkedIn post, 2nd place: "a repeat top performer across our challenges" · 2026
-- [Winners Announcement: The 3LC Cotton Weed Detection Challenge](https://www.kaggle.com/competitions/the-3lc-cotton-weed-detection-challenge/discussion/656852), Kaggle, 3rd place and Most Innovative Solution award · 2025
 - [We Have Our Winners! The 3LC.AI Cotton Weed Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7404907853053894656-rG2h), LinkedIn post · December 10, 2025
 - [Awards ceremony: "AI Challenge: Predicting the adoption of fiber optics in Togo"](https://digital.gouv.tg/evenements/ceremonie-de-remise-de-prix-challenge-ia?lang=en), Ministry of Digital Economy and Digital Transformation (MENTD), with the Togo Digital Agency (ATD) and Zindi · October 18, 2024
 
