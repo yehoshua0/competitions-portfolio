@@ -35,11 +35,14 @@ _Figures as of December 2026._
 | Competition | Domain | Platform | Core tech | Result |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Google WAXAL ASR, phase 2](./zindi/waxal-asr-phase2)** | Speech | Zindi | MMS-1B adapters, Whisper, LID routing, pseudo-labels, KenLM | **4th** · private 0.7718 (WER 0.365, CER 0.110) |
-| **[3LC Multi-Vehicle Detection](./kaggle/3lc-mvdc)** | CV | Kaggle | Data-centric AI, YOLOv8n, sequence-aware split, HDBSCAN weighting | 🥈 **2nd place** (final judging) · private mAP@0.5 0.920 · [demo](https://mvdc-heoshua.streamlit.app) |
-| **[3LC Cotton Weed Detection](./kaggle/the-3lc-cotton-weed-detection-challenge)** | CV | Kaggle | Data-centric AI, YOLOv8n, 3LC label iteration | 🥉 **3rd place** (final judging) |
+| **[3LC Multi-Vehicle Detection](./kaggle/3lc-mvdc)** | CV | Kaggle | Data-centric AI, YOLOv8n, sequence-aware split, HDBSCAN weighting | 🥈 **2nd / 97 teams** (final, offline-validated) · private mAP@0.5 0.920 · [demo](https://mvdc-heoshua.streamlit.app) |
+| **[3LC Cotton Weed Detection](./kaggle/the-3lc-cotton-weed-detection-challenge)** | CV | Kaggle | Data-centric AI, YOLOv8n, 3LC label iteration | 🥉 **3rd / 203 teams** + Most Innovative Solution award (0.830) |
 | **[Togo Fiber Optics Uptake](./zindi/togo-fiber-optics-uptake-prediction-challenge)** | Tabular | Zindi | MOSAIKS satellite features, stacking (XGBoost, LightGBM, CatBoost) | 🥉 **3rd / 93** · private ROC-AUC 0.927 |
 
-Other podiums without a public repository: **2nd / 467** in Lost in Transcription (Spanish–Nahuatl track) and **2nd / 73** in the MPEG-G Microbiome Classification Challenge.
+Other podiums without a public repository:
+
+- **Lost in Transcription, Spanish–Nahuatl** (Mozilla Data Collective, 2026): **2nd / 467** on the leaderboard, private WER 0.316 with team *Team for Team*; honorable mention in the DrivenData winners write-up. Omnilingual ASR CTC-7B and LLM-7B (LoRA) with a per-clip selector and character language models per Nahuatl variety.
+- **MPEG-G Microbiome Classification** (Zindi, 2025): **2nd / 73**.
 
 ## 📜 Certificates
 
@@ -106,6 +109,9 @@ Already cloned without submodules: `git submodule update --init --recursive`. De
 
 ## 📢 They talked about it
 
+- [Meet the winners of the Lost in Transcription Challenge](https://drivendata.co/blog/lost-in-transcription-winners) — DrivenData blog, honorable mention for the Spanish–Nahuatl track · December 9, 2026
+- [We Have Our Winners! The 3LC.AI Multi-Vehicle Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7476312948538478592-z6lw) — LinkedIn post, 2nd place: "a repeat top performer across our challenges" · 2026
+- [Winners Announcement — The 3LC Cotton Weed Detection Challenge](https://www.kaggle.com/competitions/the-3lc-cotton-weed-detection-challenge/discussion/656852) — Kaggle, 3rd place and Most Innovative Solution award · 2025
 - [We Have Our Winners! The 3LC.AI Cotton Weed Detection Challenge Has Concluded!](https://www.linkedin.com/posts/rishikesh-avinash-jadhav_machinelearning-computervision-objectdetection-activity-7404907853053894656-rG2h) — LinkedIn post · December 10, 2025
 - [Awards ceremony: "AI Challenge — Predicting the adoption of fiber optics in Togo"](https://digital.gouv.tg/evenements/ceremonie-de-remise-de-prix-challenge-ia?lang=en) — Ministry of Digital Economy and Digital Transformation (MENTD), with the Togo Digital Agency (ATD) and Zindi · October 18, 2024
 
