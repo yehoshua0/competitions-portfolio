@@ -2,9 +2,7 @@
 
 ![Header Image](./img/header.jpg)
 
-Competition work by **Kodjo Josué AYITEY (Yehoshua)**, Data Scientist at Togo AI Lab: speech recognition for African languages, computer vision, Earth observation and tabular ML. Each entry is a self-contained repository with its write-up and reproduction steps.
-
-Earlier work lives in [y_datascience_projects](https://github.com/yehoshua0/y_datascience_projects) and [yhsml](https://github.com/yehoshua0/yhsml).
+Competition work by **Kodjo Josué AYITEY (Yehoshua)**, Data Scientist at Togo AI Lab: speech recognition for African languages, computer vision, Earth observation and tabular ML. This page gathers the evidence behind the results on my CV: code, certificates, rankings and press. Each featured entry is a self-contained repository with its write-up and reproduction steps.
 
 <p align="center">
   <a href="https://zindi.world/users/yehoshua">
@@ -24,9 +22,9 @@ Earlier work lives in [y_datascience_projects](https://github.com/yehoshua0/y_da
 
 | | |
 | :--- | :--- |
-| **Zindi** | **#1 in Togo** (all-time) · #46 worldwide, best #38 · 47 challenges · 1.2K submissions |
-| **Kaggle** | 46 competitions (41 solo) |
-| **Hugging Face** | [12 ASR models](https://huggingface.co/yehoshua01) (MMS-1B, Whisper, HuBERT) for Lingala and Shona |
+| **[Zindi](https://zindi.world/users/yehoshua)** | **[#1 in Togo](https://zindi.world/community?leaderboard=all-time&country=TG)** (all-time) · #46 worldwide, best #38 · 47 challenges · 1.2K submissions |
+| **[Kaggle](https://www.kaggle.com/aaaml007)** | 46 competitions (41 solo) |
+| **[Hugging Face](https://huggingface.co/yehoshua01)** | [12 ASR models](https://huggingface.co/yehoshua01) (MMS-1B, Whisper, HuBERT) for Lingala and Shona |
 
 _Figures as of December 2026._
 
@@ -41,8 +39,13 @@ _Figures as of December 2026._
 
 Other podiums without a public repository:
 
-- **Lost in Transcription, Spanish–Nahuatl** (Mozilla Data Collective, 2026): **2nd / 467** on the leaderboard, private WER 0.316 with team *Team for Team*; honorable mention in the DrivenData winners write-up. Omnilingual ASR CTC-7B and LLM-7B (LoRA) with a per-clip selector and character language models per Nahuatl variety.
-- **MPEG-G Microbiome Classification** (Zindi, 2025): **2nd / 73**.
+- **[Lost in Transcription, Spanish–Nahuatl](https://competitions.mozilladatacollective.com/competitions/3/lost-in-transcription-sp-nh/)** (Mozilla Data Collective, 2026): **2nd / 467** on the leaderboard, private WER 0.316 with team *Team for Team*; [honorable mention](https://drivendata.co/blog/lost-in-transcription-winners) in the DrivenData winners write-up. Omnilingual ASR CTC-7B and LLM-7B (LoRA) with a per-clip selector and character language models per Nahuatl variety.
+- **[MPEG-G Microbiome Classification](https://zindi.africa/zc/2XHMWwW)** (Zindi, 2025): **2nd / 73**.
+
+## 🤖 Projects
+
+- **[Yehoshua Oxygen](https://yehoshua-oxygen.vercel.app/)** (2026): AI agent that enters or assists with Kaggle competitions. In autonomous mode it reached 17/18 on [Kaggle First Competition](https://www.kaggle.com/competitions/first-competition-exhibition), with real-time resource monitoring and Gemini/Grok support.
+- **[WAXAL ASR models](https://huggingface.co/yehoshua01)** (2026): 12 speech recognition checkpoints for Lingala and Shona (MMS-1B, Whisper-turbo, HuBERT, QLoRA Whisper large-v3), released with the WAXAL phase 2 entry.
 
 ## 📜 Certificates
 
@@ -70,7 +73,7 @@ Other podiums without a public repository:
 </table>
 
 <p align="center">
-  <a href="./certificates/"><b>🗂️ Browse all 12 certificates →</b></a>
+  <a href="./certificates/"><b>🗂️ Browse all 12 certificates</b></a>
 </p>
 
 ## 🛠️ Repository structure
@@ -116,6 +119,7 @@ Already cloned without submodules: `git submodule update --init --recursive`. De
 
 ## 📫 Connect
 
+- **GitHub:** [yehoshua0](https://github.com/yehoshua0)
 - **Zindi:** [yehoshua](https://zindi.world/users/yehoshua)
 - **Kaggle:** [aaaml007](https://www.kaggle.com/aaaml007)
 - **Hugging Face:** [yehoshua01](https://huggingface.co/yehoshua01)
