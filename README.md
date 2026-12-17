@@ -8,13 +8,13 @@ Earlier work lives in [y_datascience_projects](https://github.com/yehoshua0/y_da
 
 <p align="center">
   <a href="https://zindi.world/users/yehoshua">
-    <img src="./img/zindi_gold.svg" width="110" alt="Zindi gold medals">
+    <img src="./img/medal_gold.svg" width="110" alt="Zindi gold medals">
   </a>
   <a href="https://zindi.world/users/yehoshua">
-    <img src="./img/zindi_silver.svg" width="110" alt="Zindi silver medals">
+    <img src="./img/medal_silver.svg" width="110" alt="Zindi silver medals">
   </a>
   <a href="https://zindi.world/users/yehoshua">
-    <img src="./img/zindi_bronze.svg" width="110" alt="Zindi bronze medals">
+    <img src="./img/medal_bronze.svg" width="110" alt="Zindi bronze medals">
   </a>
   <br>
   <b>Zindi medals</b>
