@@ -17,7 +17,7 @@ Earlier work lives in [y_datascience_projects](https://github.com/yehoshua0/y_da
     <img src="./img/bronze_medal.svg" width="110" alt="Zindi bronze medals">
   </a>
   <br>
-  <b>Zindi: 4 gold · 7 silver · 8 bronze</b>
+  <b>Zindi medals</b>
 </p>
 
 ## At a glance

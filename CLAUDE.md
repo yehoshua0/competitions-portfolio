@@ -18,7 +18,7 @@ Portfolio aggregator for AI/ML competition entries (Zindi, Kaggle). Root repo co
 - `kaggle/the-3lc-cotton-weed-detection-challenge`
 - `kaggle/3lc-mvdc`
 
-Profile figures in `README.md` ("At a glance", medal counts) are copied by hand from the public Zindi, Kaggle and Hugging Face profiles; refresh them and the "Last updated" date together.
+Profile figures in `README.md` ("At a glance") and the medal counts inside `img/*_medal.svg` are copied by hand from the public Zindi, Kaggle and Hugging Face profiles; refresh them and the "Last updated" date together.
 
 ## Working with submodules
 
