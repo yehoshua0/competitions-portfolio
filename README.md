@@ -36,7 +36,7 @@ _Figures as of December 2026._
 | :--- | :--- | :--- | :--- | :--- |
 | **[Google WAXAL ASR, phase 2](./zindi/waxal-asr-phase2)** | Speech | Zindi | MMS-1B adapters, Whisper, LID routing, pseudo-labels, KenLM | **4th** · private 0.7718 (WER 0.365, CER 0.110) |
 | **[3LC Multi-Vehicle Detection](./kaggle/3lc-mvdc)** | CV | Kaggle | Data-centric AI, YOLOv8n, sequence-aware split, HDBSCAN weighting | 🥈 **2nd / 97 teams** (final, offline-validated) · private mAP@0.5 0.920 · [demo](https://mvdc-heoshua.streamlit.app) |
-| **[3LC Cotton Weed Detection](./kaggle/the-3lc-cotton-weed-detection-challenge)** | CV | Kaggle | Data-centric AI, YOLOv8n, 3LC label iteration | 🥉 **3rd / 203 teams** + Most Innovative Solution award (0.830) |
+| **[3LC Cotton Weed Detection](./kaggle/the-3lc-cotton-weed-detection-challenge)** | CV | Kaggle | Data-centric AI, YOLOv8n, 3LC label iteration | 🥉 **3rd / 203 teams** |
 | **[Togo Fiber Optics Uptake](./zindi/togo-fiber-optics-uptake-prediction-challenge)** | Tabular | Zindi | MOSAIKS satellite features, stacking (XGBoost, LightGBM, CatBoost) | 🥉 **3rd / 93** · private ROC-AUC 0.927 |
 
 Other podiums without a public repository:
